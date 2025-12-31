@@ -25,6 +25,10 @@ bin/
 
 ### VS Code ###
 .vscode/
+.DS_Store
+*.iml
+.idea/
+*.class
 
 ### Mac OS ###
 .DS_Store
